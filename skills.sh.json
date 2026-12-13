@@ -1,1 +1,1 @@
-{"$schema": "https://skills.sh/schemas/skills.sh.schema.json", "groupings": [{"title"
+{"$schema": "https://skills.sh/schemas/skills.sh.schema.json", "groupings": [{"title": "History for Sleep", "description": "Find a calm, long-form The Sleeping Past episode to fall asleep to.", "skills": ["the-sleeping-past-history"]}]}
