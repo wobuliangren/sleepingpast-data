@@ -424,6 +424,50 @@
    "url": "https://www.youtube.com/watch?v=da2ZCJHoC58",
    "type": "long",
    "video_id": "da2ZCJHoC58"
+  },
+  {
+   "episode": "",
+   "title": "The Winter Alfred the Great Hid in the Marshes | History for Sleep",
+   "topic": "alfred jewel",
+   "duration_seconds": 60,
+   "duration_minutes": 1.0,
+   "published_at": "2026-12-20T01:39:19Z",
+   "url": "https://www.youtube.com/watch?v=ses-pJBymx4",
+   "type": "short",
+   "video_id": "ses-pJBymx4"
+  },
+  {
+   "episode": "",
+   "title": "No Chimney — Where Did the Smoke Go? #shorts",
+   "topic": "calm narration",
+   "duration_seconds": 52,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-20T16:41:44Z",
+   "url": "https://www.youtube.com/watch?v=5c0J4o9ls_M",
+   "type": "short",
+   "video_id": "5c0J4o9ls_M"
+  },
+  {
+   "episode": 18,
+   "title": "Why Did the Ancient World Choose Only Seven Wonders? | History for Sleep",
+   "topic": "ancient history",
+   "duration_seconds": 6633,
+   "duration_minutes": 110.5,
+   "published_at": "2026-12-21T00:43:54Z",
+   "url": "https://www.youtube.com/watch?v=l8VF-o2Q2q4",
+   "type": "long",
+   "video_id": "l8VF-o2Q2q4"
+  },
+  {
+   "episode": "",
+   "title": "Why Only Seven Wonders? #shorts",
+   "topic": "ancient history",
+   "duration_seconds": 51,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-21T02:13:04Z",
+   "url": "https://www.youtube.com/watch?v=8qTctBg2trk",
+   "type": "short",
+   "video_id": "8qTctBg2trk"
   }
  ]
 }
