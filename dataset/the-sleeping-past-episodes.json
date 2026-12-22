@@ -468,6 +468,39 @@
    "url": "https://www.youtube.com/watch?v=8qTctBg2trk",
    "type": "short",
    "video_id": "8qTctBg2trk"
+  },
+  {
+   "episode": "",
+   "title": "The Scribe Wakes Before the Sun #shorts",
+   "topic": "ancient egypt",
+   "duration_seconds": 51,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-21T16:44:23Z",
+   "url": "https://www.youtube.com/watch?v=yz0YoQhwIZE",
+   "type": "short",
+   "video_id": "yz0YoQhwIZE"
+  },
+  {
+   "episode": 19,
+   "title": "The Tsar Who Worked in a Shipyard: Peter the Great and the Remaking of Russia | History for Sleep",
+   "topic": "ancient history",
+   "duration_seconds": 6126,
+   "duration_minutes": 102.1,
+   "published_at": "2026-12-22T00:23:53Z",
+   "url": "https://www.youtube.com/watch?v=wu-BY9TVl3U",
+   "type": "long",
+   "video_id": "wu-BY9TVl3U"
+  },
+  {
+   "episode": "",
+   "title": "Tsar or Carpenter? Peter the Great in a Shipyard #shorts",
+   "topic": "bedtime story",
+   "duration_seconds": 50,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-22T02:41:38Z",
+   "url": "https://www.youtube.com/watch?v=PAzgPxM1tBk",
+   "type": "short",
+   "video_id": "PAzgPxM1tBk"
   }
  ]
 }
