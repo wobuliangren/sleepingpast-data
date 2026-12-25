@@ -567,6 +567,39 @@
    "url": "https://www.youtube.com/watch?v=D6Q3LL8mYUw",
    "type": "short",
    "video_id": "D6Q3LL8mYUw"
+  },
+  {
+   "episode": "",
+   "title": "A Letter With No Address #shorts",
+   "topic": "bedtime story",
+   "duration_seconds": 55,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-24T16:44:37Z",
+   "url": "https://www.youtube.com/watch?v=0U7RFbjp0iQ",
+   "type": "short",
+   "video_id": "0U7RFbjp0iQ"
+  },
+  {
+   "episode": 22,
+   "title": "What the Alchemists Found Instead: The Whole History of Alchemy | History for Sleep",
+   "topic": "alchemists",
+   "duration_seconds": 6864,
+   "duration_minutes": 114.4,
+   "published_at": "2026-12-25T00:47:59Z",
+   "url": "https://www.youtube.com/watch?v=KfYqBmrdWfk",
+   "type": "long",
+   "video_id": "KfYqBmrdWfk"
+  },
+  {
+   "episode": "",
+   "title": "Alchemy Failed. So Why Chemistry? #shorts",
+   "topic": "alchemists",
+   "duration_seconds": 49,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-25T02:42:13Z",
+   "url": "https://www.youtube.com/watch?v=Zr5hK0oC2Rc",
+   "type": "short",
+   "video_id": "Zr5hK0oC2Rc"
   }
  ]
 }
