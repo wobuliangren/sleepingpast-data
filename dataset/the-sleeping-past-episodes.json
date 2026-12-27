@@ -197,7 +197,7 @@
   {
    "episode": 9,
    "title": "The Whole Life of Charlemagne | History for Sleep",
-   "topic": "",
+   "topic": "aachen",
    "duration_seconds": 9857,
    "duration_minutes": 164.3,
    "published_at": "2026-12-11T00:24:11Z",
@@ -219,7 +219,7 @@
   {
    "episode": 10,
    "title": "The Whole Life of Napoleon | History for Sleep",
-   "topic": "",
+   "topic": "bedtime story",
    "duration_seconds": 8929,
    "duration_minutes": 148.8,
    "published_at": "2026-12-12T00:37:21Z",
@@ -633,6 +633,39 @@
    "url": "https://www.youtube.com/watch?v=ZNJjueW1oMw",
    "type": "short",
    "video_id": "ZNJjueW1oMw"
+  },
+  {
+   "episode": "",
+   "title": "Why Did Sailors Sleep in Hammocks? #shorts",
+   "topic": "age of sail",
+   "duration_seconds": 55,
+   "duration_minutes": 0.9,
+   "published_at": "2026-12-26T16:44:55Z",
+   "url": "https://www.youtube.com/watch?v=EV_2SRR_fIU",
+   "type": "short",
+   "video_id": "EV_2SRR_fIU"
+  },
+  {
+   "episode": 24,
+   "title": "How Did Anyone Know the Time Before Clocks? | History for Sleep",
+   "topic": "astrolabe",
+   "duration_seconds": 6479,
+   "duration_minutes": 108.0,
+   "published_at": "2026-12-27T00:58:18Z",
+   "url": "https://www.youtube.com/watch?v=cC5CG2AQm3Y",
+   "type": "long",
+   "video_id": "cC5CG2AQm3Y"
+  },
+  {
+   "episode": "",
+   "title": "How Did Anyone Know the Time Before Clocks? #shorts",
+   "topic": "church bells",
+   "duration_seconds": 58,
+   "duration_minutes": 1.0,
+   "published_at": "2026-12-27T02:58:09Z",
+   "url": "https://www.youtube.com/watch?v=s1MwRrbd_8A",
+   "type": "short",
+   "video_id": "s1MwRrbd_8A"
   }
  ]
 }
