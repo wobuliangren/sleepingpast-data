@@ -3,8 +3,8 @@
 Long, calm history narrations made to fall asleep to — ordinary people's daily life in the past, told slowly.
 
 - Channel: [The Sleeping Past](https://www.youtube.com/channel/UCYA_Qy1WpqSAxUqGxJXipiQ)
-- Contents: every public video on the channel — 67 rows
-  (27 long episodes, 40 Shorts), latest published 2026-12-30.
+- Contents: every public video on the channel — 70 rows
+  (28 long episodes, 42 Shorts), latest published 2026-12-31.
 - Files: `the-sleeping-past-episodes.csv` and `the-sleeping-past-episodes.json` (same rows).
 - Fields: episode number (long-form sequence in publish order; Shorts
   and compilations unnumbered), title, topic,
