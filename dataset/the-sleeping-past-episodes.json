@@ -787,6 +787,39 @@
    "url": "https://www.youtube.com/watch?v=aPSrCzVzb5U",
    "type": "short",
    "video_id": "aPSrCzVzb5U"
+  },
+  {
+   "episode": "",
+   "title": "Medieval Nights Had Two Sleeps #shorts",
+   "topic": "bedtime story",
+   "duration_seconds": 51,
+   "duration_minutes": 0.8,
+   "published_at": "2026-12-31T16:30:12Z",
+   "url": "https://www.youtube.com/watch?v=AUiglnpDhrY",
+   "type": "short",
+   "video_id": "AUiglnpDhrY"
+  },
+  {
+   "episode": 29,
+   "title": "122 Years Britain Taxed Candlelight | History for Sleep",
+   "topic": "Faraday candle lectures",
+   "duration_seconds": 6321,
+   "duration_minutes": 105.3,
+   "published_at": "2027-01-01T01:07:48Z",
+   "url": "https://www.youtube.com/watch?v=UPVu5QReXQw",
+   "type": "long",
+   "video_id": "UPVu5QReXQw"
+  },
+  {
+   "episode": "",
+   "title": "The Poor Light Britain Didn't Tax #shorts",
+   "topic": "beeswax",
+   "duration_seconds": 46,
+   "duration_minutes": 0.8,
+   "published_at": "2027-01-01T03:43:53Z",
+   "url": "https://www.youtube.com/watch?v=BwH8k_DvizY",
+   "type": "short",
+   "video_id": "BwH8k_DvizY"
   }
  ]
 }
